@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.bozid95.SnappyTool</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Snappy Tool</name>
+  <summary>Screenshot and smooth 60 FPS screen recorder</summary>
+  <description>
+    <p>
+      Snappy Tool is a lightweight, fast screenshot and screen recording utility
+      for Linux desktops. Capture any screen region, window, or full display
+      instantly, or record smooth 60 FPS videos with an on-screen countdown.
+    </p>
+    <ul>
+      <li>Instant screenshots in PNG (lossless), JPEG, or WebP with auto-copy to clipboard</li>
+      <li>Smooth 60 FPS screen recording in MP4, MKV, WebM, or 2-pass palette GIF</li>
+      <li>Optional microphone or system audio capture</li>
+      <li>Customizable output folders, naming patterns, and global shortcuts</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.bozid95.SnappyTool.desktop</launchable>
+  <url type="homepage">https://widodo.my.id</url>
+  <url type="vcs-browser">https://github.com/bozid95/snappy-tool</url>
+  <url type="bugtracker">https://github.com/bozid95/snappy-tool/issues</url>
+  <developer id="id.my.widodo">
+    <name>Widodo</name>
+  </developer>
+  <provides>
+    <binary>snappy-tool</binary>
+  </provides>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="1.0.0" date="2026-12-17">
+      <description>
+        <p>Initial release of Snappy Tool with region/window/fullscreen screenshots and 60 FPS recording.</p>
+      </description>
+    </release>
+  </releases>
+</component>

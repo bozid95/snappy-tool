@@ -38,10 +38,22 @@ snipping-tools/
 
 ```bash
 ./packaging/build_deb.sh
-sudo apt install ./dist/snipping-tool_1.1.2_all.deb
+sudo dpkg -i ./dist/snipping-tool_1.0.0_all.deb
+sudo apt-get install -f -y
 ```
 
-Installing the `.deb` automatically registers **Snipping Tool** in your Linux Mint Application Menu (_Graphics_, _Sound & Video_, and _Accessories_).
+Installing the `.deb` automatically registers **Snappy Tool** in your Linux Mint Application Menu (_Graphics_, _Sound & Video_, and _Accessories_).
+
+## Flatpak / Flathub
+
+Flatpak & AppStream metadata files are included in:
+- `data/metainfo/io.github.bozid95.SnappyTool.metainfo.xml`
+- `packaging/flatpak/io.github.bozid95.SnappyTool.yml`
+
+```bash
+flatpak-builder --user --install --force-clean build-flatpak packaging/flatpak/io.github.bozid95.SnappyTool.yml
+flatpak run io.github.bozid95.SnappyTool
+```
 
 ## Run from Source & Test
 
