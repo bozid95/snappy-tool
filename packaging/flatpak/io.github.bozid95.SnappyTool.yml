@@ -22,7 +22,7 @@ modules:
     sources:
       - type: archive
         url: https://www.x.org/releases/individual/app/xwininfo-1.1.6.tar.xz
-        sha256: 001614c1c28320701980147f8c39b06d958178b5908605f46798fb42544081f5
+        sha256: 3518897c17448df9ba99ad6d9bb1ca0f17bc0ed7c0fd61281b34ceed29a9253f
 
   - name: snappy-tool
     buildsystem: simple
