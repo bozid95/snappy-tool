@@ -47,6 +47,7 @@ Installing the `.deb` automatically registers **Snappy Tool** in your Linux Mint
 ## Flatpak / Flathub
 
 Flatpak & AppStream metadata files are included in:
+
 - `data/metainfo/io.github.bozid95.SnappyTool.metainfo.xml`
 - `packaging/flatpak/io.github.bozid95.SnappyTool.yml`
 
