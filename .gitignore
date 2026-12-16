@@ -9,6 +9,8 @@ venv/
 
 # Packaging & build artifacts
 build/
+build-flatpak/
+.flatpak-builder/
 dist/
 *.deb
 
