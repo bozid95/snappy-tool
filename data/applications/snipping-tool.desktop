@@ -1,0 +1,30 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Snappy Tool
+GenericName=Screenshot & Screen Recorder
+Comment=Capture screenshots and record smooth 60 FPS videos on Linux Mint
+Exec=snipping-tool
+Icon=snipping-tool
+StartupWMClass=snipping-tool
+Terminal=false
+Categories=Graphics;AudioVideo;Utility;GTK;
+Keywords=screenshot;snipping;snappy;record;screen;capture;video;
+StartupNotify=true
+Actions=screenshot-area;record-area;record-window;settings;
+
+[Desktop Action screenshot-area]
+Name=Region Screenshot
+Exec=snipping-tool --screenshot-area
+
+[Desktop Action record-area]
+Name=Record Region
+Exec=snipping-tool --record-area
+
+[Desktop Action record-window]
+Name=Record Window
+Exec=snipping-tool --record-window
+
+[Desktop Action settings]
+Name=Preferences
+Exec=snipping-tool --settings
