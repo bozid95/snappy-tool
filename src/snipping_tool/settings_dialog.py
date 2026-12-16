@@ -9,7 +9,7 @@ import gi
 
 gi.require_version("Gtk", "3.0")
 gi.require_version("Gdk", "3.0")
-from gi.repository import Gdk, Gtk
+from gi.repository import Gdk, GLib, Gtk
 
 from snipping_tool.capture import list_audio_sources
 from snipping_tool.config import DEFAULT_CONFIG, save_config
@@ -128,7 +128,7 @@ class ShortcutCaptureButton(Gtk.Button):
 
 def _section_heading(title: str) -> Gtk.Label:
     lbl = Gtk.Label()
-    lbl.set_markup(f"<b>{title}</b>")
+    lbl.set_markup(f"<b>{GLib.markup_escape_text(title)}</b>")
     lbl.set_halign(Gtk.Align.START)
     lbl.set_margin_top(6)
     lbl.set_margin_bottom(2)
